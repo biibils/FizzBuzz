@@ -1,0 +1,14 @@
+D:\WEBDEV\ParadayaSE\Paradaya02\FizzBuzz\bin\Debug\net8.0\FizzBuzz.exe
+D:\WEBDEV\ParadayaSE\Paradaya02\FizzBuzz\bin\Debug\net8.0\FizzBuzz.deps.json
+D:\WEBDEV\ParadayaSE\Paradaya02\FizzBuzz\bin\Debug\net8.0\FizzBuzz.runtimeconfig.json
+D:\WEBDEV\ParadayaSE\Paradaya02\FizzBuzz\bin\Debug\net8.0\FizzBuzz.dll
+D:\WEBDEV\ParadayaSE\Paradaya02\FizzBuzz\bin\Debug\net8.0\FizzBuzz.pdb
+D:\WEBDEV\ParadayaSE\Paradaya02\FizzBuzz\obj\Debug\net8.0\FizzBuzz.GeneratedMSBuildEditorConfig.editorconfig
+D:\WEBDEV\ParadayaSE\Paradaya02\FizzBuzz\obj\Debug\net8.0\FizzBuzz.AssemblyInfoInputs.cache
+D:\WEBDEV\ParadayaSE\Paradaya02\FizzBuzz\obj\Debug\net8.0\FizzBuzz.AssemblyInfo.cs
+D:\WEBDEV\ParadayaSE\Paradaya02\FizzBuzz\obj\Debug\net8.0\FizzBuzz.csproj.CoreCompileInputs.cache
+D:\WEBDEV\ParadayaSE\Paradaya02\FizzBuzz\obj\Debug\net8.0\FizzBuzz.dll
+D:\WEBDEV\ParadayaSE\Paradaya02\FizzBuzz\obj\Debug\net8.0\refint\FizzBuzz.dll
+D:\WEBDEV\ParadayaSE\Paradaya02\FizzBuzz\obj\Debug\net8.0\FizzBuzz.pdb
+D:\WEBDEV\ParadayaSE\Paradaya02\FizzBuzz\obj\Debug\net8.0\FizzBuzz.genruntimeconfig.cache
+D:\WEBDEV\ParadayaSE\Paradaya02\FizzBuzz\obj\Debug\net8.0\ref\FizzBuzz.dll
